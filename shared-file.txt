@@ -11,3 +11,4 @@ Current Version: Version A
 ==================================================
 
 The purpose of this file is to intentionally create merge conflicts.
+Conflicting change from branch-b
